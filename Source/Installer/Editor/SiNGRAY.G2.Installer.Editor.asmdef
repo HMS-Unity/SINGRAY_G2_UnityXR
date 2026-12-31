@@ -1,0 +1,7 @@
+{
+  "name": "SiNGRAY.G2.Installer.Editor",
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

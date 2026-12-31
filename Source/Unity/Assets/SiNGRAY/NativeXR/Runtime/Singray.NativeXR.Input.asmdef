@@ -1,0 +1,6 @@
+{
+    "name": "Singray.NativeXR.Input",
+    "rootNamespace": "Singray.NativeXR",
+    "references": ["Unity.InputSystem"],
+    "autoReferenced": true
+}

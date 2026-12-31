@@ -1,0 +1,10 @@
+* text=auto
+*.png binary
+*.pdf binary
+*.md text eol=lf
+*.csv text eol=lf
+LICENSE text eol=lf
+
+# Preserve the archived source bytes on all platforms.
+/Source/Installer/** -text
+/Source/Unity/** -text

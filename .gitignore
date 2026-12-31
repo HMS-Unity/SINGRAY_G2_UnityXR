@@ -1,0 +1,278 @@
+# Only the reviewed customer files belong in this repository.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/Dependencies.csv
+!/ThirdPartyNotices.md
+!/Documentation/
+!/Documentation/QuickStart.md
+!/Documentation/Integration.md
+!/Documentation/API.md
+!/Documentation/API-Index.csv
+!/Documentation/Samples.md
+!/Documentation/G2-Targets.pdf
+!/Documentation/Validation.md
+!/Images/
+!/Images/Installer.png
+!/Images/G2Settings.png
+!/Images/BuildSamples.png
+
+# Selected source and its original Unity metadata
+!/Source/
+!/Source/Installer/
+!/Source/Installer/Editor/
+!/Source/Unity/
+!/Source/Unity/Assets/
+!/Source/Unity/Assets/Scenes/
+!/Source/Unity/Assets/SiNGRAY/
+!/Source/Unity/Assets/SiNGRAY/Editor/
+!/Source/Unity/Assets/SiNGRAY/Features/
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/
+!/Source/Unity/Assets/SiNGRAY/Features/Resources/
+!/Source/Unity/Assets/SiNGRAY/MRTK3/
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Editor/
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/
+!/Source/Unity/Assets/SiNGRAY/NativeXR/
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Hands/
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime/
+!/Source/Unity/Assets/SiNGRAY/Prefabs/
+!/Source/Unity/Assets/SiNGRAY/Samples/
+!/Source/Unity/Assets/Simulation/
+!/Source/Unity/Assets/XRFoundation/
+!/Source/Unity/Assets/XRFoundation/Core/
+!/Source/Unity/Assets/XRFoundation/Core/Input/
+!/Source/Unity/Assets/XRFoundation/Core/Input/Editor/
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal/
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/
+!/Source/Unity/Assets/XRFoundation/SampleScenes/
+!/Source/Unity/Assets/XRFoundation/SampleScenes/KeyInput/
+!/Source/Unity/Assets/XRFoundation/SampleScenes/KeyInput/Scripts/
+!/.gitattributes
+!/Source/Installer/Editor.meta
+!/Source/Installer/Editor/G2Installer.cs
+!/Source/Installer/Editor/G2Installer.cs.meta
+!/Source/Installer/Editor/G2InstallerView.cs
+!/Source/Installer/Editor/G2InstallerView.cs.meta
+!/Source/Installer/Editor/G2SimulationSetup.cs
+!/Source/Installer/Editor/G2SimulationSetup.cs.meta
+!/Source/Installer/Editor/G2Uninstall.cs
+!/Source/Installer/Editor/G2Uninstall.cs.meta
+!/Source/Installer/Editor/G2Welcome.cs
+!/Source/Installer/Editor/G2Welcome.cs.meta
+!/Source/Installer/Editor/SiNGRAY.G2.Installer.Editor.asmdef
+!/Source/Installer/Editor/SiNGRAY.G2.Installer.Editor.asmdef.meta
+!/Source/README.md
+!/Source/Unity/Assets/Scenes/G2HandKeyboard.cs
+!/Source/Unity/Assets/Scenes/G2HandKeyboard.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Editor/G2HandQuickStart.cs
+!/Source/Unity/Assets/SiNGRAY/Editor/G2HandQuickStart.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Editor/G2SampleBuild.cs
+!/Source/Unity/Assets/SiNGRAY/Editor/G2SampleBuild.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2ManagerSetup.cs
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2ManagerSetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2ProjectProfile.cs
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2ProjectProfile.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2SdkInspector.cs
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2SdkInspector.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2SettingsProvider.cs
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2SettingsProvider.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2StandardSceneSetup.cs
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2StandardSceneSetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2StandardSceneWindow.cs
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2StandardSceneWindow.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2XRPackage.cs
+!/Source/Unity/Assets/SiNGRAY/Features/Editor/G2XRPackage.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2Calibration.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2Calibration.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2CameraFeatures.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2CameraFeatures.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2DeviceDiagnostics.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2DeviceDiagnostics.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2FeatureModule.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2FeatureModule.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2GeometryFeatures.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2GeometryFeatures.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2MeshScanner.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2MeshScanner.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2PlaneScanner.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2PlaneScanner.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2RtpJpeg.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2RtpJpeg.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2RtspServer.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2RtspServer.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2RtspStream.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2RtspStream.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2SceneSettings.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2SceneSettings.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2SdkManager.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2SdkManager.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2SpatialFeatures.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2SpatialFeatures.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/G2StandardScene.cs
+!/Source/Unity/Assets/SiNGRAY/Features/G2StandardScene.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Resources.meta
+!/Source/Unity/Assets/SiNGRAY/Features/Resources/G2GeometryLines.shader
+!/Source/Unity/Assets/SiNGRAY/Features/Resources/G2GeometryLines.shader.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Editor.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Editor/G2Mrtk3Setup.cs
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Editor/G2Mrtk3Setup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2GrabInteractor.cs
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2GrabInteractor.cs.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2HandController.cs
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2HandController.cs.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2HandsSubsystem.cs
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2HandsSubsystem.cs.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2Mrtk3HandRig.cs
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2Mrtk3HandRig.cs.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2PokeInteractor.cs
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2PokeInteractor.cs.meta
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2RayInteractor.cs
+!/Source/Unity/Assets/SiNGRAY/MRTK3/Runtime/G2RayInteractor.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2AndroidReview.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2AndroidReview.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2InputSetup.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2InputSetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2MrtkRigSetup.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2MrtkRigSetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2ProjectSetup.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2ProjectSetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2SetupWindow.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2SetupWindow.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2XRDevicesSetup.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2XRDevicesSetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2XRDisplaySetup.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2XRDisplaySetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2XRHandsSetup.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Editor/G2XRHandsSetup.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Hands.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Hands/G2XRHands.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Hands/G2XRHands.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Hands/G2XRHandsProvider.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Hands/G2XRHandsProvider.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2DisplayTrace.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2DisplayTrace.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2MrtkInputBridge.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2MrtkInputBridge.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2MrtkRig.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2MrtkRig.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2NativeXRLoader.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2NativeXRLoader.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2XRDeviceHost.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2XRDeviceHost.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2XRDisplayHost.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Integration/G2XRDisplayHost.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime/G2InputDevices.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime/G2InputDevices.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime/G2InputSession.cs
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime/G2InputSession.cs.meta
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime/Singray.NativeXR.Input.asmdef
+!/Source/Unity/Assets/SiNGRAY/NativeXR/Runtime/Singray.NativeXR.Input.asmdef.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 AprilTag.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 AprilTag.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Calibration.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Calibration.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Device Diagnostics.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Device Diagnostics.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Fisheye.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Fisheye.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Hand Tracking.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Hand Tracking.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Key Input.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Key Input.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 MR Capture.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 MR Capture.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Mesh Scan.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Mesh Scan.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Plane Detection.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Plane Detection.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Point Cloud.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Point Cloud.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 QR Code.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 QR Code.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 RGB.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 RGB.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 RGBD.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 RGBD.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 SDK Manager.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 SDK Manager.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Spatial Map.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Spatial Map.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Static Gesture.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 Static Gesture.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 ToF Depth.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 ToF Depth.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 ToF IR.prefab
+!/Source/Unity/Assets/SiNGRAY/Prefabs/G2 ToF IR.prefab.meta
+!/Source/Unity/Assets/SiNGRAY/Samples.meta
+!/Source/Unity/Assets/SiNGRAY/Samples/G2CameraViewer.cs
+!/Source/Unity/Assets/SiNGRAY/Samples/G2CameraViewer.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Samples/G2KeyPanel.cs
+!/Source/Unity/Assets/SiNGRAY/Samples/G2KeyPanel.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Samples/G2QrDepth.cs
+!/Source/Unity/Assets/SiNGRAY/Samples/G2QrDepth.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Samples/G2SensorSample.cs
+!/Source/Unity/Assets/SiNGRAY/Samples/G2SensorSample.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Samples/G2SpaceSample.cs
+!/Source/Unity/Assets/SiNGRAY/Samples/G2SpaceSample.cs.meta
+!/Source/Unity/Assets/SiNGRAY/Samples/G2TestHub.cs
+!/Source/Unity/Assets/SiNGRAY/Samples/G2TestHub.cs.meta
+!/Source/Unity/Assets/Simulation/G2EditorHandPreviewProfile.cs
+!/Source/Unity/Assets/Simulation/G2EditorHandPreviewProfile.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Editor.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Editor/SingrayKeyInputEditor.cs
+!/Source/Unity/Assets/XRFoundation/Core/Input/Editor/SingrayKeyInputEditor.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal/DeviceEventHub.cs
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal/DeviceEventHub.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal/DeviceEventPump.cs
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal/DeviceEventPump.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal/KeyStateProcessor.cs
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/Internal/KeyStateProcessor.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyInput.cs
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyInput.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyMappingProfile.cs
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyMappingProfile.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyTypes.cs
+!/Source/Unity/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyTypes.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/G2FisheyeChannel.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/G2FisheyeChannel.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/G2PreviewCapture.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/G2PreviewCapture.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/G2ShortcutKeys.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/G2ShortcutKeys.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/ISingrayG2Backend.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/ISingrayG2Backend.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2Manager.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2Manager.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2NativeBackend.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2NativeBackend.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2SimulationBackend.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2SimulationBackend.cs.meta
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2Types.cs
+!/Source/Unity/Assets/XRFoundation/Core/SingrayG2/Runtime/SingrayG2Types.cs.meta
+!/Source/Unity/Assets/XRFoundation/SampleScenes.meta
+!/Source/Unity/Assets/XRFoundation/SampleScenes/KeyInput.meta
+!/Source/Unity/Assets/XRFoundation/SampleScenes/KeyInput/Scripts.meta
+!/Source/Unity/Assets/XRFoundation/SampleScenes/KeyInput/Scripts/SingrayKeyInputExample.cs
+!/Source/Unity/Assets/XRFoundation/SampleScenes/KeyInput/Scripts/SingrayKeyInputExample.cs.meta

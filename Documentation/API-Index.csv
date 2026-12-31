@@ -1,0 +1,1555 @@
+﻿Core path,Declaring scope,Declaration in this preview,Source comparison
+Foundation/Common/Scripts/CSVFile.cs,,public class CSVFile,Match
+Foundation/Common/Scripts/CSVFile.cs,CSVFile,"public CSVFile (byte[] data, Encoding encoding)",Match
+Foundation/Common/Scripts/CSVFile.cs,CSVFile,public CSVFile (string path),Match
+Foundation/Common/Scripts/CSVFile.cs,CSVFile,public int ColCount get,Match
+Foundation/Common/Scripts/CSVFile.cs,CSVFile,public int RowCount get,Match
+Foundation/Common/Scripts/CSVFile.cs,CSVFile,"public string GetValue (int row, int col)",Match
+Foundation/Common/Scripts/CSVFile.cs,CSVFile,public string[] GetValue (int row),Match
+Foundation/Common/Scripts/CSVFile.cs,CSVFile,public string[][] Data get,Match
+Foundation/Common/Scripts/FrameRateCounter.cs,,public class FrameRateCounter : MonoBehaviour,Match
+Foundation/Common/Scripts/FrameRateCounter.cs,FrameRateCounter,public Text display,Match
+Foundation/Common/Scripts/FrameRateCounter.cs,FrameRateCounter,public enum DisplayMode,Match
+Foundation/Common/Scripts/FrameRateCounter.cs,FrameRateCounter.DisplayMode,FPS,Match
+Foundation/Common/Scripts/FrameRateCounter.cs,FrameRateCounter.DisplayMode,MS,Match
+Foundation/Common/Scripts/MyDebugTool.cs,,public sealed class MyDebugTool,Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,public static bool diagnosticsEnable,Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,public static bool logEnable,Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,public static void Log (object message),Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,"public static void Log (object message, Object context)",Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,"public static void LogDiagnostic (string category, string key, object message, float minIntervalSeconds = 1f)",Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,"public static void LogDiagnosticWarning (string category, string key, object message, float minIntervalSeconds = 1f)",Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,public static void LogError (object message),Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,"public static void LogError (object message, Object context)",Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,public static void LogWarning (object message),Match
+Foundation/Common/Scripts/MyDebugTool.cs,MyDebugTool,"public static void LogWarning (object message, Object context)",Match
+Foundation/Common/Scripts/SingletonMonoBehaviour.cs,,public class SingletonMonoBehaviour <T> : MonoBehaviour where T : MonoBehaviour,Match
+Foundation/Common/Scripts/SingletonMonoBehaviour.cs,SingletonMonoBehaviour,public static T Instance get,Match
+Foundation/Common/Scripts/VersionInfo.cs,Singray.Foundation,public static class VersionInfo,Match
+Foundation/Common/Scripts/VersionInfo.cs,Singray.Foundation.VersionInfo,public static string version,Match
+Foundation/Common/Scripts/VersionInfo.cs,Singray.Foundation.VersionInfo,public static void Print (),Match
+Foundation/Common/Scripts/WorkQueue.cs,,public class WorkQueue : SingletonMonoBehaviour<WorkQueue>,Match
+Foundation/Common/Scripts/WorkQueue.cs,WorkQueue,protected virtual void Awake (),Match
+Foundation/Common/Scripts/WorkQueue.cs,WorkQueue,protected virtual void Update (),Match
+Foundation/Common/Scripts/WorkQueue.cs,WorkQueue,public bool IsMainAppThread get,Match
+Foundation/Common/Scripts/WorkQueue.cs,WorkQueue,public void InvokeOnAppThread (Action action),Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation,public enum CaptureType,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation,public sealed class XvMRVideoCaptureManager : MonoBehaviour,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.CaptureType,MR,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.CaptureType,OnlyCamera,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.CaptureType,OnlyUnityScene,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public Camera BgCamera get,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public CaptureType CaptureType get set,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public RenderTexture CameraRenderTexture get,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public XvCameraManager CameraManager get,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public bool HasFrame,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public bool IsOn,Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public void StartCapture (),Match
+Foundation/MRVideoCapture/Scripts/XvMRVideoCaptureManager.cs,Singray.Foundation.XvMRVideoCaptureManager,public void StopCapture (bool closeCamera = false),Match
+Foundation/Rgbd/Scripts/XvRgbdManager.cs,Singray.Foundation,public sealed class XvRgbdManager : MonoBehaviour,Match
+Foundation/Rgbd/Scripts/XvRgbdManager.cs,Singray.Foundation.XvRgbdManager,public XvCameraManager CameraManager get,Match
+Foundation/Rgbd/Scripts/XvRgbdManager.cs,Singray.Foundation.XvRgbdManager,"public bool GetRgbPixel3DPose (Vector2 rgbPoint, ref Vector3 spacePoint)",Match
+Foundation/Rgbd/Scripts/XvRgbdManager.cs,Singray.Foundation.XvRgbdManager,"public bool GetRgbPixelPoseList (Vector2[] rgbPoint, ref pointer_3dpose[] spacePose)",Match
+Foundation/Rgbd/Scripts/XvRgbdManager.cs,Singray.Foundation.XvRgbdManager,public void StartRgbPose (),Match
+Foundation/Rgbd/Scripts/XvRgbdManager.cs,Singray.Foundation.XvRgbdManager,public void StopRgbPose (),Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation,public sealed class XvSpatialMapManager : MonoBehaviour,Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public List<Vector3> GetFeaturePoint (),Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public bool ShowFeaturePoint get,Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public long ConvertDateTimeTotTmeStamp (System.DateTime time),Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public long GetNowStamp (),Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public static UnityEvent< float> onMapMatchingEvent,Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public static UnityEvent<int > onMapLoadCompleteEvent,Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,"public static UnityEvent<int,int> onMapSaveCompleteEvent",Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public string SaveSlamMap (),Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public void LoadSlamMap (string mapPath),Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public void StartSlamMap (),Match
+Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs,Singray.Foundation.XvSpatialMapManager,public void SwitchFeaturePointState (),Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation,public class NowXslamSurface,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation,public sealed class XvSpatialMeshManager : MonoBehaviour,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation,public struct Vector3uint,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation,public struct XslamSurface,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.NowXslamSurface,public List<Vector3> vList0_t,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.NowXslamSurface,public List<Vector3> vList1_t,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.NowXslamSurface,public List<Vector3uint> vListt_t,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.NowXslamSurface,public string mapID,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.Vector3uint,public uint x,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.Vector3uint,public uint y,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.Vector3uint,public uint z,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public IntPtr textureCoordinates,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public IntPtr triangles,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public IntPtr vertexNormals,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public IntPtr vertices,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public uint id,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public uint mapId,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public uint textureHeight,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public uint textureWidth,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public uint trianglesSize,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public uint version,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XslamSurface,public uint verticesSize,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XvSpatialMeshManager,public XvCameraManager CameraManager get,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XvSpatialMeshManager,public bool IsDetecting get,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XvSpatialMeshManager,public static event Action<NowXslamSurface> meshChanged,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XvSpatialMeshManager,public static int meshSurfaceId,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XvSpatialMeshManager,"public static void OnStartSurfaceCallback (IntPtr surfaces, int size)",Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XvSpatialMeshManager,public void StartMeshDetection (),Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshManager.cs,Singray.Foundation.XvSpatialMeshManager,public void StopMeshDetection (),Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation,public sealed class XvSpatialMeshVisualizer : WorkQueue,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,protected override void Awake (),Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,protected override void Update (),Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,"public Dictionary<string, GameObject> MeshDic",Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,public bool AutoDetection,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,public bool EnableCollider,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,public bool EnableRender,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,public bool autoDetection,Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,public void SetCollider (bool enable),Match
+Foundation/SpatialMesh/Scripts/XvSpatialMeshVisualizer.cs,Singray.Foundation.XvSpatialMeshVisualizer,public void SetVisualizer (bool enable),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation,public class GestureKeyState,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation,public class GestureState,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation,public class XvStaticGestureManager : MonoBehaviour,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation,public enum HandType,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation,public enum StaticGestureStatus,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureKeyState,"public Dictionary<StaticGestureStatus, GestureState> buttonKeyDic",Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureKeyState,public GestureKeyState (int hanIndex),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureKeyState,public bool GetDoubleClick (StaticGestureStatus buttonKey),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureKeyState,public bool GetKey (StaticGestureStatus buttonKey),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureKeyState,public bool GetKeyDown (StaticGestureStatus buttonKey),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureKeyState,public bool GetKeyUp (StaticGestureStatus buttonKey),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureKeyState,public void LateUpdate (),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureState,"public GestureState (StaticGestureStatus buttonKey, int handIndex)",Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureState,public bool GetDoubleClick (),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureState,public bool GetKey (),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureState,public bool GetKeyDown (),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureState,public bool GetKeyUp (),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.GestureState,public void Update (),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.HandType,Left,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.HandType,None,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.HandType,Right,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,Call,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,Four,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,GRAB = 0,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,OpenHand,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,Pinch,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,Point,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,Rock,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,Three,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,Thumb,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,UNKONOW = -1,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.StaticGestureStatus,VICTORY,Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.XvStaticGestureManager,public StaticGestureStatus GetCurrentStaticGesture (HandType handType),Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.XvStaticGestureManager,"public bool GetKey (StaticGestureStatus buttonKey, HandType handType)",Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.XvStaticGestureManager,"public bool GetKeyDown (StaticGestureStatus gestureStatus, HandType handType)",Match
+Foundation/StaticGesture/Scripts/XvStaticGestureManager.cs,Singray.Foundation.XvStaticGestureManager,"public bool GetKeyUp (StaticGestureStatus buttonKey, HandType handType)",Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation,public class XvSystemSetting,Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation,public struct XvEvent,Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvEvent,public double hostTimestamp,Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvEvent,public int state,Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvEvent,public int type,Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvEvent,public long edgeTimestampUs,Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvSystemSetting,public delegate void device_stream_callback (XvEvent xvEvent),Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvSystemSetting,public static extern int xslam_start_event_stream (device_stream_callback cb),Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvSystemSetting,public static extern void xslam_display_set_brightnesslevel (int level),Match
+Foundation/SystemSetting/Base/XvSystemSetting.cs,Singray.Foundation.XvSystemSetting,public static extern void xslam_stop_event_stream (),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation,public sealed class XvSystemSettingManager : MonoBehaviour,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public IpdApplicationState IPDState get privateset,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public bool HasAppliedElectrochromicLevel get privateset,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public bool SetElectrochromicLevel (int value),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public enum IpdApplicationState,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public float GetIPD (),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public float RequestedIPD get privateset,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public int AdjustElectrochromicLevel (int delta),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public int AdjustVolume (int direction),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public int GetBrightnessLevel (),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public int GetElectrochromicLevel (),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public int GetVolumeCurrent (),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public int GetVolumeMax (),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public string IPDStatusMessage get privateset,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public void SetBrightnessLevel (int level),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public void SetIPD (float ipd),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public void XSlamStartEventStream (device_stream_callback cb),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager,public void XSlamStopEventStream (),Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager.IpdApplicationState,Failed,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager.IpdApplicationState,Idle,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager.IpdApplicationState,NativeAccepted,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager.IpdApplicationState,Pending,Match
+Foundation/SystemSetting/XvSystemSettingManager.cs,Singray.Foundation.XvSystemSettingManager.IpdApplicationState,RenderOnly,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation,public class TagDetection,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation,public class XvAprilTag,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.TagDetection,public Vector3 rotation,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.TagDetection,public Vector3 translation,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.TagDetection,public Vector4 quaternion,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.TagDetection,public byte[] qrcode,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.TagDetection,public float confidence,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.TagDetection,public int id,Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.XvAprilTag,"public delegate void TagArrayCallback (IntPtr tagData, int count)",Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.XvAprilTag,public static TagDetection[] GetRgbDetectTags (),Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.XvAprilTag,"public static TagDetection[] StartFishEyeDetector (string tagFamily, double size)",Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.XvAprilTag,"public static void StartRgbDetector (string tagFamily, double size, TagArrayCallback tagArrayCallback)",Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.XvAprilTag,public static void StopFishEyeDetector (),Match
+Foundation/TagRecognizer/Scripts/Base/XvAprilTag.cs,Singray.Foundation.XvAprilTag,public static void StopRgbDetector (),Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation,public class XvTagRecognizerBehavior : MonoBehaviour,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation.XvTagRecognizerBehavior,public TagDetection TagDetection,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation.XvTagRecognizerBehavior,public UnityEvent OnFoundEvent,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation.XvTagRecognizerBehavior,public UnityEvent OnLostEvent,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation.XvTagRecognizerBehavior,public bool ifCheck,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation.XvTagRecognizerBehavior,public int id,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation.XvTagRecognizerBehavior,public string qrcodeID,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerBehavior.cs,Singray.Foundation.XvTagRecognizerBehavior,public void btnClick (GameObject btn),Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation,public enum CameraType,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation,public enum RecognizerMode,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation,public sealed class XvTagRecognizerManager : MonoBehaviour,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.CameraType,FishEye = 1,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.CameraType,Rgb = 0,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.RecognizerMode,FishEye_Apriltag,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.RecognizerMode,None,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.RecognizerMode,RGB_Apriltag,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.RecognizerMode,RGB_QRCode,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public RecognizerMode RecognizerMode,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public UnityEvent<TagDetection[]> OnDetectedAprilTagEvent,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public XvCameraManager XvCameraManager get,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public double Size get set,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public float Confidence get set,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public string TagGroupName get set,Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public void SetDetectStatus (bool isDetect),Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public void StartTagDetector (RecognizerMode recognizerMode),Match
+Foundation/TagRecognizer/Scripts/XvTagRecognizerManager.cs,Singray.Foundation.XvTagRecognizerManager,public void StopTagDetector (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvARCameraManager.cs,Singray.Foundation,public sealed class XvARCameraManager,Match
+Foundation/Viewer/Scripts/Base/Manager/XvARCameraManager.cs,Singray.Foundation.XvARCameraManager,public bool IsOn get,Match
+Foundation/Viewer/Scripts/Base/Manager/XvARCameraManager.cs,Singray.Foundation.XvARCameraManager,public static XvARCameraManager GetXvARCameraManager (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvARCameraManager.cs,Singray.Foundation.XvARCameraManager,public void StartCapture (XvARCameraParameter xvARCameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvARCameraManager.cs,Singray.Foundation.XvARCameraManager,public void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvARCameraManager.cs,Singray.Foundation.XvARCameraManager,public void Update (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvStereoCameraManager.cs,Singray.Foundation,public sealed class XvStereoCameraManager,Match
+Foundation/Viewer/Scripts/Base/Manager/XvStereoCameraManager.cs,Singray.Foundation.XvStereoCameraManager,public bool IsOn get,Package-specific declaration
+Foundation/Viewer/Scripts/Base/Manager/XvStereoCameraManager.cs,Singray.Foundation.XvStereoCameraManager,public static XvStereoCameraManager GetXvStereoCameraManager (bool left),Match
+Foundation/Viewer/Scripts/Base/Manager/XvStereoCameraManager.cs,Singray.Foundation.XvStereoCameraManager,public void StartCapture (XvStereoCameraParameter xvStereoCameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvStereoCameraManager.cs,Singray.Foundation.XvStereoCameraManager,public void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvStereoCameraManager.cs,Singray.Foundation.XvStereoCameraManager,public void Update (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation,public class XvTofDepth,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation,public class XvTofIR,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation,public enum TofStreamType,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation,public sealed class XvTofManager,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.TofStreamType,DeapthStream,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.TofStreamType,IRStream,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.TofStreamType,Unknown = 0,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofDepth,public bool IsOn get privateset,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofDepth,public void StartCapture (XvTofCameraParameter xvTofCameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofDepth,public void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofDepth,public void Update (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofIR,public bool IsOn get privateset,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofIR,public void StartCapture (XvTofCameraParameter xvTofIRCameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofIR,public void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofIR,public void Update (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public bool IsOn (TofStreamType streamType),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public bool modelSet,Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public static XvTofManager GetXvTofManager (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public void SetTofStreamMode (int mode),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public void StartCapture (XvTofCameraParameter xvTofCameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public void StartTofIRStream (XvTofCameraParameter xvTofIRCameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public void StartTofStream (XvTofCameraParameter xvTofIRCameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public void StopCapture (TofStreamType streamType),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public void StopTofStream (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvTofManager.cs,Singray.Foundation.XvTofManager,public void Update (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvWebCameraManager.cs,Singray.Foundation,public sealed class XvWebCameraManager,Match
+Foundation/Viewer/Scripts/Base/Manager/XvWebCameraManager.cs,Singray.Foundation.XvWebCameraManager,public bool IsOn get,Match
+Foundation/Viewer/Scripts/Base/Manager/XvWebCameraManager.cs,Singray.Foundation.XvWebCameraManager,public static XvWebCameraManager GetXvWebCameraManager (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvWebCameraManager.cs,Singray.Foundation.XvWebCameraManager,public void StartCapture (XvWebCameraParameter cameraParameter),Match
+Foundation/Viewer/Scripts/Base/Manager/XvWebCameraManager.cs,Singray.Foundation.XvWebCameraManager,public void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/Manager/XvWebCameraManager.cs,Singray.Foundation.XvWebCameraManager,public void Update (),Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation,public class XvARCamera : XvCameraBase,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation,public class XvARCameraParameter : XvCameraParameterSetting,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation,public enum ExposureMode,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.ExposureMode,AutoExposure = 0,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.ExposureMode,ManualExposure = 1,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCamera,"public XvARCamera (XvARCameraParameter cameraParameter, FrameArrived frameArrived) : base(cameraParameter, frameArrived)",Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCamera,public bool needOpenCamera,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCamera,public override void StartCapture (),Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCamera,public override void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCamera,public override void Update (),Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCameraParameter,public ExposureMode exposureMode,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCameraParameter,public RgbResolution rgbResolution,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCameraParameter,public float exposureTimeMs,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCameraParameter,public int exposureGain,Match
+Foundation/Viewer/Scripts/Base/XvARCamera.cs,Singray.Foundation.XvARCameraParameter,public int fps,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation,public class XvCameraBase,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation,public class XvCameraParameterSetting,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,protected XvCameraParameterSetting xvCameraParameterSetting,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,protected bool isOpen,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,protected cameraData cameraData,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,public FrameArrived frameArrived,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,"public XvCameraBase (XvCameraParameterSetting xvCameraParameterSetting, FrameArrived frameArrived)",Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,public bool IsOpen get,Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,public delegate void FrameArrived (cameraData cameraData),Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,public virtual void StartCapture (),Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,public virtual void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/XvCameraBase.cs,Singray.Foundation.XvCameraBase,public virtual void Update (),Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation,public class XvStereoCamera : XvCameraBase,Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation,public class XvStereoCameraParameter : XvCameraParameterSetting,Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation,public enum StereoCameraIndex,Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.StereoCameraIndex,Camera2 = 2,Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.StereoCameraIndex,Camera3 = 3,Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.StereoCameraIndex,LeftEye = 0,Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.StereoCameraIndex,RightEye = 1,Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.XvStereoCamera,"public XvStereoCamera (XvStereoCameraParameter cameraParameter, FrameArrived frameArrived) : base(cameraParameter, frameArrived)",Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.XvStereoCamera,public override void StartCapture (),Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.XvStereoCamera,public override void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.XvStereoCamera,public override void Update (),Match
+Foundation/Viewer/Scripts/Base/XvStereoCamera.cs,Singray.Foundation.XvStereoCameraParameter,public StereoCameraIndex cameraIndex,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation,public class XvTofCamera : XvCameraBase,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation,public class XvTofCameraParameter : XvCameraParameterSetting,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation,public enum SonyTofLibMode,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation,public enum TofFramerate,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation,public enum TofResolution,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation,public enum TofStreamMode,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.SonyTofLibMode,IQMIX_DF,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.SonyTofLibMode,IQMIX_SF,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.SonyTofLibMode,LABELIZE_DF,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.SonyTofLibMode,LABELIZE_SF,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.SonyTofLibMode,M2MIX_DF,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.SonyTofLibMode,M2MIX_SF,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofFramerate,FPS_10,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofFramerate,FPS_15,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofFramerate,FPS_20,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofFramerate,FPS_25,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofFramerate,FPS_30,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofFramerate,FPS_5,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofResolution,HQVGA,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofResolution,QVGA,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofResolution,Unknown = -1,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofResolution,VGA,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofStreamMode,CloudOnLeftHandSlam = 4,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofStreamMode,CloudOnly = 1,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofStreamMode,DepthAndCloud = 2,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofStreamMode,DepthOnly = 0,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.TofStreamMode,None = 3,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCamera,"public XvTofCamera (XvTofCameraParameter cameraParameter, FrameArrived frameArrived) : base(cameraParameter, frameArrived)",Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCamera,public override void StartCapture (),Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCamera,public override void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCamera,public override void Update (),Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCameraParameter,public SonyTofLibMode sonyTofLibMode,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCameraParameter,public TofFramerate tofFramerate,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCameraParameter,public TofResolution tofResolution,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCameraParameter,public TofStreamMode tofStreamMode,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCameraParameter,public TofStreamType streamType,Match
+Foundation/Viewer/Scripts/Base/XvTofCamera.cs,Singray.Foundation.XvTofCameraParameter,public bool enableGamma,Match
+Foundation/Viewer/Scripts/Base/XvTofIRCamera.cs,Singray.Foundation,public class XvTofIRCamera : XvCameraBase,Match
+Foundation/Viewer/Scripts/Base/XvTofIRCamera.cs,Singray.Foundation.XvTofIRCamera,"public XvTofIRCamera (XvTofCameraParameter cameraParameter, FrameArrived frameArrived) : base(cameraParameter, frameArrived)",Match
+Foundation/Viewer/Scripts/Base/XvTofIRCamera.cs,Singray.Foundation.XvTofIRCamera,public override void StartCapture (),Match
+Foundation/Viewer/Scripts/Base/XvTofIRCamera.cs,Singray.Foundation.XvTofIRCamera,public override void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/XvTofIRCamera.cs,Singray.Foundation.XvTofIRCamera,public override void Update (),Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation,public class XvWebCamera : XvCameraBase,Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation,public class XvWebCameraParameter : XvCameraParameterSetting,Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation.XvWebCamera,"public XvWebCamera (XvWebCameraParameter cameraParameter, FrameArrived frameArrived) : base(cameraParameter, frameArrived)",Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation.XvWebCamera,public override void StartCapture (),Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation.XvWebCamera,public override void StopCapture (),Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation.XvWebCamera,public override void Update (),Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation.XvWebCameraParameter,public int fps,Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation.XvWebCameraParameter,public int height,Match
+Foundation/Viewer/Scripts/Base/XvWebCamera.cs,Singray.Foundation.XvWebCameraParameter,public int width,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation,public class cameraData,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation,public enum RgbResolution,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation,public enum XvCameraStreamType,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation,public sealed class XvCameraManager : MonoBehaviour,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation,public struct CameraParameter,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public Quaternion rgb_extrinsic_rot,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public Quaternion rgb_rotation,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public Quaternion rotation,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public Vector3 position,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public Vector3 rgb_extrinsic_pos,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public Vector3 rgb_position,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public double timeStamp,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float cx,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float cy,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float focal,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float fx,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float fy,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float height,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float k1,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float k2,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float k3,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float p1,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float p2,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.CameraParameter,public float width,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.RgbResolution,RGB_1280x720 = 1,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.RgbResolution,RGB_1920x1080 = 0,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.RgbResolution,RGB_2560x1920 = 4,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.RgbResolution,RGB_320x240 = 3,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.RgbResolution,RGB_3840x2160 = 5,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.RgbResolution,RGB_640x480 = 2,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public XvARCameraParameter XvARCameraParameter,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public XvTofCameraParameter XvTofCameraParameter,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public XvWebCameraParameter XvWebCameraParameter,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public bool GetPointCloudData (out Vector3[] data),Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public bool IsOn (XvCameraStreamType cameraType),Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public int Fps get,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public int Height get,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public int Width get,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public static UnityEvent<cameraData> onARCameraStreamFrameArrived,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public static UnityEvent<cameraData> onLeftStereoStreamFrameArrived,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public static UnityEvent<cameraData> onRightStereoStreamFrameArrived,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public static UnityEvent<cameraData> onTofDepthCameraStreamFrameArrived,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public static UnityEvent<cameraData> onTofIRCameraStreamFrameArrived,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public static UnityEvent<cameraData> onWebCameraStreamFrameArrived,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public void SetTofExposure (int exposureTimeMs),Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,"public void SetTofExposure (int libmode, int resulution, int fps, float exposureTimeMs)",Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public void StartCapture (XvCameraStreamType cameraType),Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public void StartTofPointCloud (),Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public void StopCapture (XvCameraStreamType cameraType),Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraManager,public void StopTofPointCloud (),Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraStreamType,ARCameraStream,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraStreamType,LeftStereoCameraStream,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraStreamType,RightStereoCameraStream,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraStreamType,TofDepthCameraStream,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraStreamType,TofIRCameraStream,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.XvCameraStreamType,WebCameraStream,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.cameraData,public CameraParameter parameter,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.cameraData,public Texture tex,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.cameraData,public int texHeight,Match
+Foundation/Viewer/Scripts/XvCameraManager.cs,Singray.Foundation.cameraData,public int texWidth,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem,public sealed class SingrayKeyInput : MonoBehaviour,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem,public sealed class SingrayKeyUnityEvent : UnityEvent<SingrayKeyEvent>,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem,public sealed class SingrayKnobUnityEvent : UnityEvent<int>,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public SingrayKnobUnityEvent OnKnobRotated,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public UnityEvent OnBackClick,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public UnityEvent OnConfirmClick,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public UnityEvent OnVolumeDownClick,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public UnityEvent OnVolumeUpClick,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public bool HasReceivedEvents get privateset,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public bool IsListening,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public bool IsPressed (SingrayKeyCode key),Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public bool IsSimulation get privateset,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public event Action<SingrayKeyEvent> KeyCancelled,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public event Action<SingrayKeyEvent> KeyClick,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public event Action<SingrayKeyEvent> KeyDown,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public event Action<SingrayKeyEvent> KeyUp,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public event Action<SingrayKnobEvent> KnobRotated,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public event Action<SingrayRawInputEvent> RawEvent,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public int LastNativeStartResult,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public string ActiveMappingName,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public string DeviceName get privateset,Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public void SetMappingProfile (SingrayKeyMappingProfile profile),Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public void SimulateKeyClick (SingrayKeyCode key),Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public void SimulateKeyDown (SingrayKeyCode key),Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public void SimulateKeyUp (SingrayKeyCode key),Match
+Input/Runtime/SingrayKeyInput.cs,Singray.InputSystem.SingrayKeyInput,public void SimulateKnob (int steps),Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem,public sealed class SingrayKeyMappingProfile : ScriptableObject,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public Binding[] bindings,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public int anticlockwiseState,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public int clockwiseState,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public int downState,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public int knobType,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public int upState,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public string[] deviceNameMatches,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile,public struct Binding,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile.Binding,"public Binding (int type, SingrayKeyCode code)",Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile.Binding,public SingrayKeyCode key,Match
+Input/Runtime/SingrayKeyMappingProfile.cs,Singray.InputSystem.SingrayKeyMappingProfile.Binding,public int rawType,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem,public enum SingrayKeyAction,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem,public enum SingrayKeyCode,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem,public enum SingrayKeyInputMode,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem,public readonly struct SingrayKeyEvent,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem,public readonly struct SingrayKnobEvent,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem,public readonly struct SingrayRawInputEvent,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyAction,Cancelled,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyAction,Click,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyAction,Down,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyAction,Up,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyCode,Adjustment,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyCode,Back,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyCode,Confirm,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyCode,KnobButton,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyCode,Unknown,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyCode,VolumeDown,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyCode,VolumeUp,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyEvent,public SingrayKeyAction Action get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyEvent,public SingrayKeyCode Key get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyEvent,public double Time get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyEvent,public float HeldSeconds get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyEvent,public int RawState get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyEvent,public int RawType get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyEvent,public long DeviceTimestampUs get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyInputMode,Auto,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKeyInputMode,Simulation,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKnobEvent,public double Time get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKnobEvent,public int Steps get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayKnobEvent,public long DeviceTimestampUs get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayRawInputEvent,public double HostTimestamp get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayRawInputEvent,public int State get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayRawInputEvent,public int Type get,Match
+Input/Runtime/SingrayKeyTypes.cs,Singray.InputSystem.SingrayRawInputEvent,public long DeviceTimestampUs get,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,,public class XvXRHeadTrackingExtend : MonoBehaviour,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public RotationAxes axes,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public enum RotationAxes,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public float maximumX,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public float maximumY,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public float minimumX,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public float minimumY,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public float sensitivityX,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend,public float sensitivityY,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend.RotationAxes,MouseX = 1,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend.RotationAxes,MouseXAndY = 0,Match
+Sdk/XR/Scripts/XvXRHeadTrackingExtend.cs,XvXRHeadTrackingExtend.RotationAxes,MouseY = 2,Match
+Sdk/XR/Scripts/XvXRSetting.cs,,public class XvXRSetting : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine,public class XvXRAndroidDevice : XvXRMobileDevice,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,"protected const string dllName = ""XvXRRenderPlugin""",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,protected override void ComputeEyesFromProfile (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,protected virtual void ProcessEvents (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public delegate void CallGetQuaternion (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override XvXRConfigInfo.Lenses GetEyeCenter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override bool GetDeviceState (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override float[] GetXvXROpticalParameter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void CloseVrRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void Destroy (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void Init (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void OpenVrRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void PostRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void ReadConfigInfo (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void UpdateAtwPoseEnable (bool isEnable),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void UpdateIsSingleTexture (bool isSingleTexture),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public override void UpdateState (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,"public static extern bool getCurrentPose ([In, Out] double[] pose)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,"public static extern bool getCurrentTwoPose ([In, Out] double[] currPose, [In, Out] double[] predPose)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,"public static extern bool getCurrentTwoPoseWithTimesResult ([In, Out] double[] currPose, [In, Out] double[] predPose, ref long currPoseTimestamp, ref long predPoseTimestamp)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public static extern bool getDeviceState (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public static extern bool readStereoDisplayCalibration (ref API.stereo_pdm_calibration calib),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public static extern bool updateCalibra (double distance),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public static extern void SetFrame (int Frame),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public static extern void SetUForecast (float Forecast),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,public static void RenderPluginCallback (int eventId),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRAndroidDevice.cs,Singray.Engine.XvXRAndroidDevice,"public void SetSrcQuaternionUnity (Quaternion quaternion, long timestamp)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine,public abstract class XvXRBaseDevice,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected API.stereo_pdm_calibration fed,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,"protected Dictionary<RenderTexture, RenderTexture> renderTextureDepthMap",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected Matrix4x4 leftEyeProjection,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected Matrix4x4 rightEyeProjection,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected MutablePose3D headPose,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected MutablePose3D leftEyePose,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected MutablePose3D rightEyePose,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected MutablePose3D tempHeadPose,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture leftRenderTexture,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture leftRenderTextureCopy,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture leftRenderTextureCopyAtw,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture leftRenderTextureCopyAtw1,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture leftRenderTextureCopyAtw2,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture rightRenderTexture,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture rightRenderTextureCopy,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture rightRenderTextureCopyAtw,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture rightRenderTextureCopyAtw1,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture rightRenderTextureCopyAtw2,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected RenderTexture[] depthRenderTextures,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected Vector2 recommendedTextureSize,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected XvXRBaseDevice (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected XvXROpticalParameter_t mParameter,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected bool isUseDefaultScreen,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected bool openVrRender,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected bool userDefined,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected const int renderEventId = 0x666666,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected double[] left_intrinsic,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected double[] right_intrinsic,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected int iR,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected long posetimestamp,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected static int distance_mm,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected static int renderEndId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected static int[] CURId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected static int[] LRRId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,protected virtual void ComputeEyesFromProfile (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public API.stereo_pdm_calibration GetFed (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public Matrix4x4 GetProjection (XvXRManager.Eye eye),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public Pose3D GetEyePose (XvXRManager.Eye eye),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public Pose3D GetHeadPose (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public RenderTexture GetDepthTexture (RenderTexture colorTexture),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public RenderTexture GetTexture (bool isLeftRender),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public RenderTexture[] rt,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public XvXRConfigInfo Info get protectedset,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract XvXRConfigInfo.Lenses GetEyeCenter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract bool GetDeviceState (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract void Init (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract void PostRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract void Recenter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract void SetDistortionCorrectionEnabled (bool enabled),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,"public abstract void SetStereoScreen (RenderTexture leftRenderTexture, RenderTexture rightRenderTexture)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract void UpdateScreenData (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public abstract void UpdateState (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public bool SupportsUnityRenderEvent (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public static XvXRBaseDevice GetDevice (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public static int leftCurId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public static int rightCurId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public struct DisplayMetrics,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual DisplayMetrics GetDisplayMetrics (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual RenderTexture[] CreateStereoScreen (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual bool SupportsNativeDistortionCorrection (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual float[] GetXvXROpticalParameter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual void CloseVrRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual void Destroy (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual void OnApplicationQuit (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual void OpenVrRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual void UpdateAtwPoseEnable (bool isEnable),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public virtual void UpdateIsSingleTexture (bool isSingleTexture),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public void SetFed (API.stereo_pdm_calibration fed_),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,"public void UpdateTexture (float sumDis, int tCount)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public void setFedDis (double val),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public volatile bool isConnected,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public volatile bool isReadFed,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public volatile float CosX,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice,public volatile float CosY,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice.DisplayMetrics,"public float xdpi,ydpi",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRBaseDevice.cs,Singray.Engine.XvXRBaseDevice.DisplayMetrics,"public int width,height",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine,public abstract class XvXRMobileDevice : XvXRBaseDevice,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected const int changeRenderDataEventId = 0x666668,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected const int copyRederEventId = 0x7666666,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected const int initRenderEventId = 0x666667,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected const int jniEnvInitEventId = 0x66660,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected const int renderEventId = 0x666666,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected int lastLeftId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected int lastRightId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,protected void CheckTextureId (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,public abstract void ReadConfigInfo (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,public override void PostRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,public override void Recenter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,public override void SetDistortionCorrectionEnabled (bool enabled),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,"public override void SetStereoScreen (RenderTexture leftRenderTexture, RenderTexture rightRenderTexture)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,public override void UpdateScreenData (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,public void ChangeRenderData (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRMobileDevice.cs,Singray.Engine.XvXRMobileDevice,public void InitRenderEvent (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine,public class XvXRUnityEditorDevice : XvXRBaseDevice,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,protected IntPtr lastLeftId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,protected IntPtr lastRightId,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,protected Texture2D leftRenderTexture2D,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,protected Texture2D rightRenderTexture2D,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,protected const int initRenderTextureId = 0x766667,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,protected override void ComputeEyesFromProfile (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,protected virtual void ProcessEvents (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public const int EventDeviceConnected = 0,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public const int EventDeviceDisconnected = 1,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,"public const string dllName = ""XvXRRenderPlugin""",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,"public delegate void PluginCallbackDelegate (int eventId, bool param)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override DisplayMetrics GetDisplayMetrics (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override RenderTexture[] CreateStereoScreen (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override XvXRConfigInfo.Lenses GetEyeCenter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override bool GetDeviceState (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override void Init (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override void OnApplicationQuit (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override void PostRender (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override void Recenter (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override void SetDistortionCorrectionEnabled (bool enabled),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,"public override void SetStereoScreen (RenderTexture leftRenderTexture, RenderTexture rightRenderTexture)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override void UpdateScreenData (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public override void UpdateState (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public static Queue<int> EventQueue get,Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public static extern IntPtr GetRenderEventFunc (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,"public static extern bool GetCurrentPose ([In, Out] double[] pose)",Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public static extern bool ReadStereoDisplayCalibration (ref API.stereo_pdm_calibration calib),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public static extern void RegisterPluginCallbackDelegate (PluginCallbackDelegate callbackDelegate),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public static extern void TerminatePlugin (),Match
+Sdk/XR/XvXRScripts/Engine/Devices/XvXRUnityEditorDevice.cs,Singray.Engine.XvXRUnityEditorDevice,public void ReadConfigInfo (),Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine,public class MutablePose3D : Pose3D,Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine,public class Pose3D,Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.MutablePose3D,public new void Set (Matrix4x4 matrix),Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.MutablePose3D,"public new void Set (Vector3 position, Quaternion orientation)",Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.MutablePose3D,public void SetRightHanded (Matrix4x4 matrix),Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,protected static readonly Matrix4x4 flipZ,Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,protected void Set (Matrix4x4 matrix),Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,"protected void Set (Vector3 position, Quaternion orientation)",Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,public Matrix4x4 Matrix get protectedset,Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,public Matrix4x4 RightHandedMatrix get,Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,public Pose3D (),Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,public Pose3D (Matrix4x4 matrix),Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,"public Pose3D (Vector3 position, Quaternion orientation)",Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,public Quaternion Orientation get set,Match
+Sdk/XR/XvXRScripts/Engine/Pose3D.cs,Singray.Engine.Pose3D,public Vector3 Position get set,Match
+Sdk/XR/XvXRScripts/Engine/Windows/XvXREyeMirrorPrivew.cs,Singray.Engine,public class XvXREyeMirrorPrivew : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/Windows/XvXREyeMirrorPrivew.cs,Singray.Engine.XvXREyeMirrorPrivew,new public Camera camera get privateset,Match
+Sdk/XR/XvXRScripts/Engine/XvCenterManager.cs,,public class XvCenterManager : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine,public struct XvXROpticalParameter_t,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float blue_effective_focal_length,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float bottomOffset,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float fov_bottom,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float fov_left,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float fov_right,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float fov_top,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float green_effective_focal_length,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float left_eye_center_x,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float left_eye_center_y,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float red_effective_focal_length,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float right_eye_center_x,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float right_eye_center_y,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float screenDistance,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float screen_height_physics,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float screen_height_pixels,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float screen_width_physics,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float screen_width_pixels,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float separation,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float[] blue_coff,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float[] green_coff,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public float[] red_coff,Match
+Sdk/XR/XvXRScripts/Engine/XvXRData.cs,Assets.XvXRScripts.Engine.XvXROpticalParameter_t,public int renderType,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine,public class XvXREye : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,new public Camera camera get privateset,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public LayerMask toggleCullingMask,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public XvXRHeadTracking Head get,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public XvXRManager.Eye eye,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public XvXRStereoController Controller get,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public bool ChangeModel,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,"public bool InitModel (GameObject obj, bool anchor = false)",Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public static double EyeDistance,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public static int EDI,Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public void SetupStereo (),Match
+Sdk/XR/XvXRScripts/Engine/XvXREye.cs,Singray.Engine.XvXREye,public void UpdateStereoValues (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRHeadTracking.cs,Singray.Engine,public class XvXRHeadTracking : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/XvXRHeadTracking.cs,Singray.Engine.XvXRHeadTracking,public Vector3 positionOrigin,Match
+Sdk/XR/XvXRScripts/Engine/XvXRHeadTracking.cs,Singray.Engine.XvXRHeadTracking,public bool trackPosition,Match
+Sdk/XR/XvXRScripts/Engine/XvXRHeadTracking.cs,Singray.Engine.XvXRHeadTracking,public bool trackRotation,Match
+Sdk/XR/XvXRScripts/Engine/XvXRHeadTracking.cs,Singray.Engine.XvXRHeadTracking,public bool updateEarly,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine,public class XvXRManager : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public DistortionCorrectionMethod DistortionCorrection get set,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public Matrix4x4 Projection (Eye eye),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public Pose3D EyePose (Eye eye),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public Pose3D HeadPose get,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public Quaternion ZeroQuaternion get set,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public RenderTexture[] StereoScreen get set,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public XvXRBaseDevice GetDevice (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public XvXRConfigInfo Info get,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public XvXRConfigInfo.Lenses GetEyeCenter (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public bool ConfiginfoChanged get privateset,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public bool IsSingleTexture,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public bool IsUseUserPose,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public bool IsVRMode get,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public bool NativeDistortionCorrectionSupported get privateset,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public bool UseUnityRemoteInput,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public bool autoUntiltHead,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public delegate void OnReCenterClickDelegate (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public delegate void StereoScreenChangeDelegate (RenderTexture[] newStereoScreen),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public delegate void VrModeChangeDelegate (bool isVrMode),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public enum Distortion,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public enum DistortionCorrectionMethod,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public enum Eye,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public event OnReCenterClickDelegate ReCenterOnClick,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public event StereoScreenChangeDelegate OnStereoScreenChanged,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public event VrModeChangeDelegate OnVrModeChangeDelegate,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public float StereoScreenScale get set,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public static RenderTexture GetTexture (bool IsLeftEye),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public static XvXRManager SDK get,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public static XvXRStereoController Controler get,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public static float zeroy,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,"public static void SetUpdateTexture (float sumDis, int tCount)",Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public void EnterVrMode (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public void LeaveVrMode (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public void PostRender (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public void ReCenter (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public void UpdateConfigInfo (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,"public void UpdateDevicePose (Quaternion quaternion, Vector3 postion)",Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,"public void UpdateOpticalParameter (XvXROpticalParameter_t param, bool isUseDefaultScreen)",Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager,public void UpdateState (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager.Distortion,Distorted,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager.Distortion,Undistorted,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager.DistortionCorrectionMethod,Native,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager.DistortionCorrectionMethod,None,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager.Eye,Center,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager.Eye,Left,Match
+Sdk/XR/XvXRScripts/Engine/XvXRManager.cs,Singray.Engine.XvXRManager.Eye,Right,Match
+Sdk/XR/XvXRScripts/Engine/XvXRPostRender.cs,Singray.Engine,public class XvXRPostRender : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/XvXRPostRender.cs,Singray.Engine.XvXRPostRender,new public Camera camera get privateset,Match
+Sdk/XR/XvXRScripts/Engine/XvXRPreRender.cs,Singray.Engine,public class XvXRPreRender : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/XvXRPreRender.cs,Singray.Engine.XvXRPreRender,new public Camera camera get privateset,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine,public class XvXRSdkConfig,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public enum PLATFORM,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public enum SDK_MODE,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static PLATFORM XvXR_PLATFORM get set,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static RenderTextureFormat textureFormat,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static SDK_MODE sdkUseMode,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static bool UseDepth,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static bool isTurnOnZForReCenter,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static int MaxWidthChoose,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static int MinWidthChoose,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static int isAberration,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static int isReverse,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static int textureDepth,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static int useAtw,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig,public static int vignette,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig.PLATFORM,XvXR_UNITY_ANDROID,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig.PLATFORM,XvXR_UNITY_EDITOR,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig.PLATFORM,XvXR_UNITY_IOS,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig.PLATFORM,XvXR_UNKOWN,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig.SDK_MODE,XvXR_UNITY_CLIENT_MODE,Match
+Sdk/XR/XvXRScripts/Engine/XvXRSdkConfig.cs,Singray.Engine.XvXRSdkConfig.SDK_MODE,XvXR_UNITY_SRC_MODE,Match
+Sdk/XR/XvXRScripts/Engine/XvXRStereoController.cs,Singray.Engine,public class XvXRStereoController : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Engine/XvXRStereoController.cs,Singray.Engine.XvXRStereoController,new public Camera camera get privateset,Match
+Sdk/XR/XvXRScripts/Engine/XvXRStereoController.cs,Singray.Engine.XvXRStereoController,public XvXREye[] Eyes get,Match
+Sdk/XR/XvXRScripts/Engine/XvXRStereoController.cs,Singray.Engine.XvXRStereoController,public XvXRHeadTracking Head get,Match
+Sdk/XR/XvXRScripts/Engine/XvXRStereoController.cs,Singray.Engine.XvXRStereoController,public void InvalidateEyes (),Match
+Sdk/XR/XvXRScripts/Engine/XvXRStereoController.cs,Singray.Engine.XvXRStereoController,public void UpdateStereoValues (),Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine,public class XvXRConfigInfo,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public Device device,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public Screen screen,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public XvXRConfigInfo Clone (),Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public XvXRConfigInfo.Lenses GetEyeCenter (),Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public XvXROpticalParameter_t parameter,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public float VerticalLensOffset get,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public float[] GetEyeVisibleTanAngles (bool isLeft),Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public struct Device,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public struct Distortion,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public struct Lenses,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public struct MaxFOV,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public struct Screen,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,public void SetDatas (float[] datas),Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo,"public void setParamter (XvXROpticalParameter_t param, float[] realFov)",Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Device,public Distortion distortionB,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Device,public Distortion distortionG,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Device,public Distortion distortionR,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Device,public Lenses lenses,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Device,public MaxFOV maxFOV,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Distortion,public float distort (float r),Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Distortion,public float distortInv (float radius),Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Distortion,public float k1,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Distortion,public float k2,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Lenses,public float bottomOffset,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Lenses,public float screenDistance,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Lenses,public float separation,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.MaxFOV,public float bottom,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.MaxFOV,public float left,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.MaxFOV,public float right,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.MaxFOV,public float top,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Screen,public float height,Match
+Sdk/XR/XvXRScripts/Engine/XvxrConfigInfo.cs,Singray.Engine.XvXRConfigInfo.Screen,public float width,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray,public class HandState,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray,public enum HandEnum,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray,public enum HandGesture,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray,public enum HandJointID,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray,public struct HandData,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandData,public Pose[] poses,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandData,public bool isTracked,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandData,public long dataFetchTimeMs,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandData,public long dataTimeStampMs,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandEnum,LeftHand,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandEnum,None = -1,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandEnum,RightHand,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandGesture,Grab,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandGesture,None = 0,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandGesture,OpenHand,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandGesture,Point,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandGesture,Victory,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,IndexDistalJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,IndexKnuckle,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,IndexMetacarpal,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,IndexMiddleJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,IndexTip,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,Invalid = -1,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,Max = PinkyTip + 1,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,MiddleDistalJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,MiddleKnuckle,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,MiddleMetacarpal,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,MiddleMiddleJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,MiddleTip,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,Palm,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,PinkyDistalJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,PinkyKnuckle,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,PinkyMetacarpal,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,PinkyMiddleJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,PinkyTip,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,RingDistalJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,RingKnuckle,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,RingMetacarpal,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,RingMiddleJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,RingTip,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,ThumbDistalJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,ThumbMetacarpalJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,ThumbProximalJoint,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,ThumbTip,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandJointID,Wrist,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public HandGesture currentGesture,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public HandState (HandEnum handEnum),Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public Pose GetJointPose (HandJointID handJointID),Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public Pose pointerPose,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public bool isPinching,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public bool isTracked,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public bool pointerPoseValid,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public float pinchStrength,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,"public readonly Dictionary<HandJointID, Pose> jointsPoseDict",Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public readonly HandEnum handEnum,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public void Reset (),Match
+Sdk/XR/XvXRScripts/Input/Hands/HandState.cs,Singray.HandState,public void UpdateHandState (HandData handData),Match
+Sdk/XR/XvXRScripts/Input/Hands/HandsManager.cs,Singray,public class HandsManager,Match
+Sdk/XR/XvXRScripts/Input/Hands/HandsManager.cs,Singray.HandsManager,public HandState GetHandState (HandEnum handEnum),Match
+Sdk/XR/XvXRScripts/Input/Hands/HandsManager.cs,Singray.HandsManager,public HandsManager (),Match
+Sdk/XR/XvXRScripts/Input/Hands/HandsManager.cs,Singray.HandsManager,public XvXRHand GetHand (HandEnum handEnum),Match
+Sdk/XR/XvXRScripts/Input/Hands/XvXRHand.cs,Singray,public class XvXRHand : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/Input/Hands/XvXRHand.cs,Singray.XvXRHand,public HandEnum HandEnum get,Match
+Sdk/XR/XvXRScripts/Input/Hands/XvXRHand.cs,Singray.XvXRHand,public HandState GetHandState (),Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray,public partial class XvXRInput : SingletonBehaviour<XvXRInput>,Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray.XvXRInput,public const int PRE_COUNT = 26,Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray.XvXRInput,public static HandData[] handDatas,Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray.XvXRInput,public static HandsManager Hands,Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray.XvXRInput,public static XvXRSkeleton xvSkeleton,Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray.XvXRInput,public static int[] LRstaticGes,Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray.XvXRInput,public static void OnGestureCallback (API.GestureData gesture),Match
+Sdk/XR/XvXRScripts/Input/XvXRInput.cs,Singray.XvXRInput,public static void OnSkeletonCallback (API.XvXRSkeleton skeleton),Match
+Sdk/XR/XvXRScripts/extend/XvXRFisheyesVstManager.cs,,public class XvXRFisheyesVstManager : MonoBehaviour,Match
+Sdk/XR/XvXRScripts/extend/XvXRFisheyesVstManager.cs,XvXRFisheyesVstManager,public GameObject leftDisplayEyeCamera,Match
+Sdk/XR/XvXRScripts/extend/XvXRFisheyesVstManager.cs,XvXRFisheyesVstManager,public GameObject leftFishEyeCamera,Match
+Sdk/XR/XvXRScripts/extend/XvXRFisheyesVstManager.cs,XvXRFisheyesVstManager,public GameObject leftFisheyePlane,Match
+Sdk/XR/XvXRScripts/extend/XvXRFisheyesVstManager.cs,XvXRFisheyesVstManager,public GameObject rightDisplayEyeCamera,Match
+Sdk/XR/XvXRScripts/extend/XvXRFisheyesVstManager.cs,XvXRFisheyesVstManager,public GameObject rightFishEyeCamera,Match
+Sdk/XR/XvXRScripts/extend/XvXRFisheyesVstManager.cs,XvXRFisheyesVstManager,public GameObject rightFisheyePlane,Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray,public class SingleTon <T> where T : new(),Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray,public class SingletonBehaviour <T> : MonoBehaviour where T : SingletonBehaviour<T>,Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray.SingleTon,public static T Instance get,Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray.SingletonBehaviour,protected bool isDirty,Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray.SingletonBehaviour,protected static T Instance get,Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray.SingletonBehaviour,protected virtual void Awake (),Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray.SingletonBehaviour,protected virtual void OnDestroy (),Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray.SingletonBehaviour,public static bool IsInitialized get,Match
+Sdk/XR/XvXRScripts/utils/SingleTon.cs,Singray.SingletonBehaviour,public static void AssertIsInitialized (),Match
+Sdk/XR/XvXRScripts/utils/XvXRLog.cs,Singray.utils,public class XvXRLog,Match
+Sdk/XR/XvXRScripts/utils/XvXRLog.cs,Singray.utils.XvXRLog,public static bool LogEnable get set,Match
+Sdk/XR/XvXRScripts/utils/XvXRLog.cs,Singray.utils.XvXRLog,public static void LogError (object message),Match
+Sdk/XR/XvXRScripts/utils/XvXRLog.cs,Singray.utils.XvXRLog,public static void LogException (System.Exception e),Match
+Sdk/XR/XvXRScripts/utils/XvXRLog.cs,Singray.utils.XvXRLog,public static void LogInfo (object message),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine,public class XvXRSdkPlugin,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern IntPtr XvXR_GetRenderEventFunc (),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern bool dd_IsLightOn (),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern bool dd_IsReady (),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern ddPlatformData dd_ReadPlatformData (),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern ddQuaternionResultData dd_ReadRotation (),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern ddRotationInfoAndPrimaryData dd_ReadRotationAndPrimaryData (),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,"public static extern void XvXR_GetTextureDesc (ref int leftTextureWidth, ref int leftTextureHeight, ref int rightTextureWidth, ref int rightTextureHeight)",Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,"public static extern void XvXR_SetRenderTextureFromUnity (System.IntPtr leftRenderTexturePtr, System.IntPtr rightRenderTexturePtr, int w, int h)",Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern void XvXR_SetTimeFromUnity (float t),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public static extern void dd_ChangeMcuDebugMode (char mode),Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,"public static extern void dd_GetMcuSlotBuffer (char type, byte[] pOutMcuSlotBuffer, ref int length)",Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,"public static extern void dd_UpdateMcuSlotBuffer (byte[] pInMcuSlotBuffer, int inLength, byte[] pOutMcuSlotBuffer, ref int outLength)",Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public struct ddPlatformData,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public struct ddPrimaryData,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public struct ddQuaternionResultData,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public struct ddRotationInfo,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin,public struct ddRotationInfoAndPrimaryData,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPlatformData,public byte[] icNumber,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPlatformData,public int batch,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPlatformData,public int icNumberLength,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPlatformData,public int mcuMode,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPlatformData,public int mcuVersion,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPlatformData,public int platform,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float ax,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float ay,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float az,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float gx,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float gy,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float gz,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float mx,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float my,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddPrimaryData,public float mz,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddQuaternionResultData,public float w,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddQuaternionResultData,public float x,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddQuaternionResultData,public float y,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddQuaternionResultData,public float z,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddQuaternionResultData,public int error,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public float w,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public float x,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public float y,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public float z,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public int dx,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public int dy,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public int dz,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfo,public int time,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfoAndPrimaryData,public ddPrimaryData ddPrimaryData,Match
+Sdk/XR/XvXRScripts/utils/XvXRSdkPlugin.cs,Singray.Engine.XvXRSdkPlugin.ddRotationInfoAndPrimaryData,public ddRotationInfo ddRotationInfo,Match
+Sdk/Xslam/Scripts/API.cs,,public class API : MonoBehaviour,Match
+Sdk/Xslam/Scripts/API.cs,API,public class plane,Match
+Sdk/Xslam/Scripts/API.cs,API,"public delegate void DataCallback (IntPtr data, int len)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public delegate void detectCslamSaved_callback (int status_of_saved_map, int map_quality)",Match
+Sdk/Xslam/Scripts/API.cs,API,public delegate void detectLocalized_callback (float percent),Match
+Sdk/Xslam/Scripts/API.cs,API,public delegate void detectSwitched_callback (int map_quality),Match
+Sdk/Xslam/Scripts/API.cs,API,public delegate void device_status_callback_ex (deviceStatus_package xp),Match
+Sdk/Xslam/Scripts/API.cs,API,public delegate void xslam_gesture_callback (GestureData gesture),Match
+Sdk/Xslam/Scripts/API.cs,API,public delegate void xslam_skeleton_callback (XvXRSkeleton skeleton),Match
+Sdk/Xslam/Scripts/API.cs,API,"public delegate void xslam_surface_callback (IntPtr surfaces, int size)",Match
+Sdk/Xslam/Scripts/API.cs,API,public enum Component,Match
+Sdk/Xslam/Scripts/API.cs,API,public enum PLATFORM,Match
+Sdk/Xslam/Scripts/API.cs,API,"public static byte[] HidWriteAndRead (byte[] wdata, int wlen)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern IntPtr xslam_get_slam_map (ref int count),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool initXvDevice (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool readDisplayCalibration (ref pdm_calibration calib),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool readIMUBias (ref imu_bias bias),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool readRGBCalibration (ref rgb_calibration calib),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool readStereoDisplayCalibration (ref stereo_pdm_calibration calib),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool readStereoFisheyesCalibration (ref stereo_fisheyes calib, ref int imu_fisheye_shift_us)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool readStereoFisheyesPDMCalibration (ref stereo_pdm_calibration calib),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool readToFCalibration (ref pdm_calibration calib),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool setPmdTofIRFunction (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_get_3dof (ref Orientation o),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_6dof (ref Vector3 position, ref Vector3 orientation, ref long timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_cloud_data ([In, Out] Vector3[] data)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_cloud_data_ex ([In, Out] Vector3[] data)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_depth_data ([In, Out] float[] data)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_get_dynamic_gesture (ref GestureData gesture),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_event (ref int type, ref int state, ref long timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_fe_images_data (ref int width, ref int height, [In, Out] byte[] left, [In, Out] byte[] right, [In, Out] double[] poseData)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_fe_mesh_params (ref double focal, ref double baseline, ref int camerasModelWidth, ref int camerasModelHeight, [In, Out] double[] leftPose, [In, Out] double[] rightPose)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_get_fisheyes_rectification_thread (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_get_gesture (ref GestureData gesture),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_hand_keypoints (ref hand_keypoints keypoints, int type)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_hand_landmark_xyz ([In, Out] Vector3[] handdata, ref int type, ref Matrix4x4 matrix)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_imu (ref Vector3 accel, ref Vector3 gyro, ref Vector3 magn, ref long timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_imu_array ([In, Out] Vector3[] imu, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_left_image (System.IntPtr data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_left_points ([In, Out] Vector2[] points, ref int size)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_plane_from_tof (IntPtr data, ref int len)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_pose_at ([In, Out] double[] poseData, double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_get_pose_confidence (ref double confidence),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_pose_prediction ([In, Out] double[] poseData, ref long timestamp, double prediction)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_rgb_image_RGBA (System.IntPtr data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_rgb_image_RGBA_Byte ([In, Out] byte[] data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_rgb_image_RGBA_flip (System.IntPtr data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_rgb_image_YUV (System.IntPtr data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_right_image (System.IntPtr data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_right_points ([In, Out] Vector2[] points, ref int size)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_tof_image (System.IntPtr data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_tofir_image (System.IntPtr data, int width, int height, ref double timestamp)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_transform (ref Matrix4x4 matrix, ref long timestamp, ref int status)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_get_transform_matrix ([In, Out] float[] matrix, ref long timestamp, ref int status)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_init (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_init_components (int components),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_init_components_with_fd (int fd, int components)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_init_with_fd (int fd),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_is_playing (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_load_map_and_switch_to_cslam (string mapStream, detectSwitched_callback cslamSwitchedCallback, detectLocalized_callback cslamLocalizedCallBack)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_play_sound (IntPtr ptr, int len)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_play_sound_file (string path),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_prime_lens (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_ready (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_reset_slam (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_rgb_set_exposure (int aecMode, int exposureGain, float exposureTimeMs)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_save_map_and_switch_to_cslam (string mapStream, detectCslamSaved_callback cslamSavedCallback, detectLocalized_callback cslamLocalizedCallBack)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_cnn_descriptor (string path),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_cnn_model (string path),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_cnn_source (int source),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_hand_config_path_s (string path),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_hms_electrochromic_level (int level),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_mic_callback (DataCallback cb),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_rgb_resolution (int res),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_set_rgb_source (int source),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_start_detect_plane_from_tof (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_start_detect_plane_from_tof_nosurface (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_start_get_rgb_pixel_buff3d_pose ([In, Out] pointer_3dpose[] pointerPose, [In, Out] Vector2[] rgbPixelPoint, int arraySize, double hostTimestamp, float radius)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_start_map (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_start_rgb_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_start_sony_tof_stream (int libmode, int resulution, int fps)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_start_speaker_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_start_stereo_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_start_tof_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_detect_plane_from_tof (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_dynamic_gesture (int source),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_gesture (int source),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_map (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_rgb_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_skeleton (int id),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_stop_skeleton_with_cb (int type, int id)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_slam_skeleton (int id),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_stop_slam_skeleton_with_cb (int type, int id)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_speaker_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_stereo_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_stop_tof_stream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_switch_audio (bool status),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_tof_set_exposure (int aecMode, int exposureGain, float exposureTimeMs)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_tof_set_steam_mode (int cmd),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_uninit (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xslam_write_and_read_hid (IntPtr wdata, int wlen, IntPtr rdata, int rlen)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xslam_zoom_lens (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern bool xvReadStereoFisheyesCalibration (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_prob ([In, Out] double[] poseData)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_rgb_pixel_3dpose (ref Vector3F pointerPose, ref Vector2F rgbPixelPoint, float radius)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_rgb_pixel_pose (ref Vector3F pointerPose, ref Vector2F rgbPixelPoint, double hostTimestamp, float radius)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_sn (IntPtr sn, int bufferSize)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_sony_tof_image ([In, Out] ushort[] data)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_tof_image ([In, Out] char[] data)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_tof_image_depth ([In, Out] float[] data)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_get_tofir_image (IntPtr data, int width, int height)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_rgb_device_get_rgba (int width, int height, System.IntPtr data1, System.IntPtr data2)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern bool xv_test_get_6dof ([In, Out] double[] poseData, ref long timestamp, double prediction)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern int xslam_detect_tags (string tagFamily, double size, ref TagData tagsArray, int arraySize)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_box_channel (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_glass_Light (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_glass_ipd (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_glass_ipd2 (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern int xslam_get_rgb_detect_tags (ref TagData tagsArray, int arraySize)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_rgb_height (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_rgb_width (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_start_mode (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_stereo_height (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_stereo_max_points (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_stereo_width (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_tof_height (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_get_tof_width (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_start_dynamic_gesture (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_start_gesture (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_start_gesture_ex_with_cb (xslam_gesture_callback cb),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_start_imu (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern int xslam_start_rgb_detect_tags (string tagFamily, double size)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern int xslam_start_rgb_detect_tags (string tagFamily, double size, ref TagData tagsArray, int arraySize)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_start_skeleton (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_start_skeleton_ex_with_cb (xslam_skeleton_callback cb),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern int xslam_start_skeleton_with_cb (int type, xslam_skeleton_callback cb)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_start_slam_skeleton (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern int xslam_start_surface_callback (bool enableSuface, bool enableTexturing, xslam_surface_callback cb)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_stop_detect_tags (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_stop_imu (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xslam_stop_rgb_detect_tags (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern int xslam_transfer_speaker_buffer (IntPtr ptr, int len)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern int xv_start_skeleton_ex_with_cb (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void rgb_set_exposure (int aecMode, int exposureGain, float exposureTimeMs)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void startRgbStream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void startTofIRStream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void startTofStream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void stopRgbStream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void stopTofStream (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_display_set_brightnesslevel (int level),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_enable_surface_reconstruction (bool enable),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_getTagDetectionrgbImage (string tagFamily, double size, TagArrayCallback tagArrayCallback)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_get_tofir_size (ref int width, ref int height)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_read_device_version (ref byte version),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_read_version (ref byte version),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_set_device_status_callback (device_status_callback_ex cb),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_set_gesture_ego (bool ego),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_set_gesture_filter (int level, bool easy_pinch)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_set_gesture_platform (int platform),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_set_glass_Light (int value, bool isroot)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_set_glass_ipd (int value, bool isroot)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_set_glass_ipd2 (int value, bool isroot)",Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_set_start_mode (int mode, bool isroot)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_slam_type (int type),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_start_fisheyes_rectification_thread (),Match
+Sdk/Xslam/Scripts/API.cs,API,"public static extern void xslam_start_tofir_stream (int libmode, int resulution, int fps)",Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_stop_fisheyes_rectification_thread (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_stop_play (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_tof_enbale_ir_gramma (bool enable),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_tof_set_framerate (float framerate),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xslam_unset_mic_callback (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xv_audio_recognize_switch_source (int source),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xv_recognize_from_local (string name),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xv_start_rgb_pixel_pose (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static extern void xv_stop_rgb_pixel_pose (),Match
+Sdk/Xslam/Scripts/API.cs,API,public static string GetSerialNumber (),Match
+Sdk/Xslam/Scripts/API.cs,API,public struct DetectData,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct GestureData,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Orientation,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Point,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Quaternion,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct RotatePoint,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Rotation9,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct SlamMap,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct TagData,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Vector2F,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Vector3D,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Vector3F,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Vector4D,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct Vector4F,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct XvXRSkeleton,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct ctransform,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct deviceStatus_package,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct hand_keypoints,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct imu_bias,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct pdm,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct pdm_calibration,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct pointer_3dpose,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct rgb_calibration,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct stereo_fisheyes,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct stereo_pdm_calibration,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct unified,Match
+Sdk/Xslam/Scripts/API.cs,API,public struct unified_calibration,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,ALL = 0xFFFF,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,CNN = 0x0080,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,EDGEP = 0x1000,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,EVENTS = 0x0040,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,HID = 0x0100,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,IMU = 0x0001,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,POSE = 0x0002,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,RGB = 0x0008,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,SLAM = 0x0800,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,STEREO = 0x0004,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,TOF = 0x0010,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,UVC = 0x0200,Match
+Sdk/Xslam/Scripts/API.cs,API.Component,VSC = 0x0400,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public Vector3F orientation,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public Vector3F position,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public Vector4F quaternion,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public byte[] qrcode,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public double hostTimestamp,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public float confidence,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public int tagID,Match
+Sdk/Xslam/Scripts/API.cs,API.DetectData,public long edgeTimestamp,Match
+Sdk/Xslam/Scripts/API.cs,API.GestureData,public Vector3D[] points,Match
+Sdk/Xslam/Scripts/API.cs,API.GestureData,public Vector3D[] slamPosition,Match
+Sdk/Xslam/Scripts/API.cs,API.GestureData,public double edgeTimestampUs,Match
+Sdk/Xslam/Scripts/API.cs,API.GestureData,public double hostTimestamp,Match
+Sdk/Xslam/Scripts/API.cs,API.GestureData,public float confidence,Match
+Sdk/Xslam/Scripts/API.cs,API.GestureData,public float distance,Match
+Sdk/Xslam/Scripts/API.cs,API.GestureData,public int[] index,Match
+Sdk/Xslam/Scripts/API.cs,API.Orientation,public Quaternion quaternion,Match
+Sdk/Xslam/Scripts/API.cs,API.Orientation,public double pitch,Match
+Sdk/Xslam/Scripts/API.cs,API.Orientation,public double roll,Match
+Sdk/Xslam/Scripts/API.cs,API.Orientation,public double yaw,Match
+Sdk/Xslam/Scripts/API.cs,API.Orientation,public double[] angularVelocity,Match
+Sdk/Xslam/Scripts/API.cs,API.Orientation,public long deviceTimestamp,Match
+Sdk/Xslam/Scripts/API.cs,API.Orientation,public long hostTimestamp,Match
+Sdk/Xslam/Scripts/API.cs,API.PLATFORM,ANDROID_DSP,Match
+Sdk/Xslam/Scripts/API.cs,API.PLATFORM,ANDROID_GPU,Match
+Sdk/Xslam/Scripts/API.cs,API.PLATFORM,ANDROID_NPU,Match
+Sdk/Xslam/Scripts/API.cs,API.PLATFORM,LINUX_CPU = 0,Match
+Sdk/Xslam/Scripts/API.cs,API.Point,public float x,Match
+Sdk/Xslam/Scripts/API.cs,API.Point,public float y,Match
+Sdk/Xslam/Scripts/API.cs,API.Point,public float z,Match
+Sdk/Xslam/Scripts/API.cs,API.Quaternion,public double w,Match
+Sdk/Xslam/Scripts/API.cs,API.Quaternion,public double x,Match
+Sdk/Xslam/Scripts/API.cs,API.Quaternion,public double y,Match
+Sdk/Xslam/Scripts/API.cs,API.Quaternion,public double z,Match
+Sdk/Xslam/Scripts/API.cs,API.RotatePoint,public float w,Match
+Sdk/Xslam/Scripts/API.cs,API.RotatePoint,public float x,Match
+Sdk/Xslam/Scripts/API.cs,API.RotatePoint,public float y,Match
+Sdk/Xslam/Scripts/API.cs,API.RotatePoint,public float z,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r0,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r1,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r2,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r3,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r4,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r5,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r6,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r7,Match
+Sdk/Xslam/Scripts/API.cs,API.Rotation9,public float r8,Match
+Sdk/Xslam/Scripts/API.cs,API.SlamMap,public Vector3 vertices,Match
+Sdk/Xslam/Scripts/API.cs,API.TagData,public DetectData[] detect,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector2F,public float x,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector2F,public float y,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector3D,public double X,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector3D,public double Y,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector3D,public double Z,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector3F,public float x,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector3F,public float y,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector3F,public float z,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4D,public double W,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4D,public double X,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4D,public double Y,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4D,public double Z,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4F,public float w,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4F,public float x,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4F,public float y,Match
+Sdk/Xslam/Scripts/API.cs,API.Vector4F,public float z,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public Point[] joints_ex,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public RotatePoint[] rotateData,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public double fisheye_timestamp,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public double[] timestamp,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public float[] scale,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public int size,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public int[] status,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public long dataFetchTimeMs,Match
+Sdk/Xslam/Scripts/API.cs,API.XvXRSkeleton,public long dataTimeStampMs,Match
+Sdk/Xslam/Scripts/API.cs,API.ctransform,public double[] rotation,Match
+Sdk/Xslam/Scripts/API.cs,API.ctransform,public double[] translation,Match
+Sdk/Xslam/Scripts/API.cs,API.deviceStatus_package,public int[] status,Match
+Sdk/Xslam/Scripts/API.cs,API.hand_keypoints,public Vector3[] point,Match
+Sdk/Xslam/Scripts/API.cs,API.imu_bias,public double[] accel_offset,Match
+Sdk/Xslam/Scripts/API.cs,API.imu_bias,public double[] gyro_offset,Match
+Sdk/Xslam/Scripts/API.cs,API.pdm,public double[] K,Match
+Sdk/Xslam/Scripts/API.cs,API.pdm_calibration,public ctransform extrinsic,Match
+Sdk/Xslam/Scripts/API.cs,API.pdm_calibration,public pdm intrinsic,Match
+Sdk/Xslam/Scripts/API.cs,API.plane,public List<Vector3D> points,Match
+Sdk/Xslam/Scripts/API.cs,API.plane,public Vector3D normal,Match
+Sdk/Xslam/Scripts/API.cs,API.plane,public double d,Match
+Sdk/Xslam/Scripts/API.cs,API.plane,public string id,Match
+Sdk/Xslam/Scripts/API.cs,API.pointer_3dpose,public Vector2 rgbPixelPoint,Match
+Sdk/Xslam/Scripts/API.cs,API.pointer_3dpose,public Vector3 pointerPose,Match
+Sdk/Xslam/Scripts/API.cs,API.pointer_3dpose,public bool isValid,Match
+Sdk/Xslam/Scripts/API.cs,API.rgb_calibration,public ctransform extrinsic,Match
+Sdk/Xslam/Scripts/API.cs,API.rgb_calibration,public pdm intrinsic1080,Match
+Sdk/Xslam/Scripts/API.cs,API.rgb_calibration,public pdm intrinsic480,Match
+Sdk/Xslam/Scripts/API.cs,API.rgb_calibration,public pdm intrinsic720,Match
+Sdk/Xslam/Scripts/API.cs,API.stereo_fisheyes,public unified_calibration[] calibrations,Match
+Sdk/Xslam/Scripts/API.cs,API.stereo_pdm_calibration,public pdm_calibration[] calibrations,Match
+Sdk/Xslam/Scripts/API.cs,API.unified,public double[] K,Match
+Sdk/Xslam/Scripts/API.cs,API.unified_calibration,public ctransform extrinsic,Match
+Sdk/Xslam/Scripts/API.cs,API.unified_calibration,public unified intrinsic,Match
+Sdk/Xslam/Scripts/BackgroudLoadRGB.cs,,public class BackgroudLoadRGB : MonoBehaviour,Match
+Sdk/Xslam/Scripts/BackgroudLoadRGB.cs,BackgroudLoadRGB,public GameObject backgroundGameObjects,Match
+Sdk/Xslam/Scripts/Bar.cs,,public class Bar : MonoBehaviour,Match
+Sdk/Xslam/Scripts/Bar.cs,Bar,public Slider negativeBar,Match
+Sdk/Xslam/Scripts/Bar.cs,Bar,public Slider positiveBar,Match
+Sdk/Xslam/Scripts/Bar.cs,Bar,public float maxValue,Match
+Sdk/Xslam/Scripts/Bar.cs,Bar,public float value,Match
+Sdk/Xslam/Scripts/Bar.cs,Bar,public void SetMaxValue (float max),Match
+Sdk/Xslam/Scripts/Data.cs,,public class Data,Match
+Sdk/Xslam/Scripts/Data.cs,Data,public HandData dataL,Match
+Sdk/Xslam/Scripts/Data.cs,Data,public HandData dataR,Match
+Sdk/Xslam/Scripts/Data.cs,Data,public class HandData,Match
+Sdk/Xslam/Scripts/Data.cs,Data,public int frameHeight,Match
+Sdk/Xslam/Scripts/Data.cs,Data,public int frameWidth,Match
+Sdk/Xslam/Scripts/Data.cs,Data.HandData,public List<Vector3> joints,Match
+Sdk/Xslam/Scripts/Data.cs,Data.HandData,public Vector3 origin,Match
+Sdk/Xslam/Scripts/Data.cs,Data.HandData,public float distX,Match
+Sdk/Xslam/Scripts/Data.cs,Data.HandData,public float distY,Match
+Sdk/Xslam/Scripts/Data.cs,Data.HandData,public float vert,Match
+Sdk/Xslam/Scripts/Fire.cs,,public class Fire,Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,"public Fire (Hand hand, GameObject fire, GameObject cube)",Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,public GameObject line,Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,public LayerMask layerMask,Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,public Ray ray,Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,public readonly GameObject cube,Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,public readonly GameObject fire,Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,public readonly Hand hand,Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,public void Draw (int type),Match
+Sdk/Xslam/Scripts/Fire.cs,Fire,"public void drawLine (int type, Matrix4x4 mt)",Match
+Sdk/Xslam/Scripts/Hand.cs,,public class Hand,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public Hand (float xMult),Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public const int JointsNum = 42,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float avgSecondsToHide,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float indexDist,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float indexDistMin,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float maxAvgWaySum,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float maxDist,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float minDist,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float show,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float showSpeed,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float speed,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float sphereScale,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float zAlpha,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public float zBeta,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public readonly GameObject spheresParent,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public readonly GameObject[] spheres,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public readonly LineRenderer[] lineRenderers,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public readonly Queue<float> waySumQueue,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public readonly float xMult,Match
+Sdk/Xslam/Scripts/Hand.cs,Hand,public void Process (Data.HandData data),Match
+Sdk/Xslam/Scripts/HandEx.cs,,public class HandEx,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public HandEx (float xMult),Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public const int JointsNum = 50,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float avgSecondsToHide,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float indexDist,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float indexDistMin,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float maxAvgWaySum,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float maxDist,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float minDist,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float show,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float showSpeed,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float speed,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float sphereScale,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float zAlpha,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public float zBeta,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public readonly GameObject spheresParent,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public readonly GameObject[] spheres,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public readonly LineRenderer[] lineRenderers,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public readonly Queue<float> waySumQueue,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public readonly float xMult,Match
+Sdk/Xslam/Scripts/HandEx.cs,HandEx,public void Process (Data.HandData data),Match
+Sdk/Xslam/Scripts/HandParams.cs,,public class HandParams : MonoBehaviour,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public const int JointsExNum = 50,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public const int JointsNum = 42,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float avgSecondsToHide,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float indexDistMin,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float maxAvgWaySum,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float maxDist,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float minDist,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float showSpeed,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float speed,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float sphereScale,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float zAlpha,Match
+Sdk/Xslam/Scripts/HandParams.cs,HandParams,public float zBeta,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,,public class ImuSensor : MonoBehaviour,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public Canvas xAxis,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public Canvas yAxis,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public Canvas zAxis,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public float maxValue,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public float xValue,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public float yValue,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public float zValue,Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,public void Set (Vector3 value),Match
+Sdk/Xslam/Scripts/ImuSensor.cs,ImuSensor,"public void SetValues (float x, float y, float z)",Match
+Sdk/Xslam/Scripts/LoadGesture.cs,,public class LoadGesture : MonoBehaviour,Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,,public class LoadHandAR : MonoBehaviour,Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,public Fire leftFire,Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,"public GameObject fireL,Cube,fireR,shipin",Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,"public Hand leftHand,rightHand",Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,public HandParams handParams,Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,public Vector3 positionOrigin,Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,public static float frustumHeight,Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,public static float frustumWidth,Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,public static void OnStartGestureCallback (API.GestureData gesture),Match
+Sdk/Xslam/Scripts/LoadHandAR.cs,LoadHandAR,public static void OnStartSkeletonCallback (API.XvXRSkeleton skeleton),Match
+Sdk/Xslam/Scripts/LoadHandleController.cs,,public class LoadHandleController : MonoBehaviour,Match
+Sdk/Xslam/Scripts/LoadIMU.cs,,public class LoadIMU : MonoBehaviour,Match
+Sdk/Xslam/Scripts/LoadIMU.cs,LoadIMU,public TextMeshProUGUI imuTxt,Match
+Sdk/Xslam/Scripts/ReadFisheyesCalibration.cs,,public class ReadFisheyesCalibration : MonoBehaviour,Match
+Sdk/Xslam/Scripts/ReadFisheyesCalibration.cs,ReadFisheyesCalibration,public void ReadStereoFisheyesCalibration (),Match
+Sdk/Xslam/Scripts/ShowFPS.cs,,public class ShowFPS : MonoBehaviour,Match
+Sdk/Xslam/Scripts/ShowFPS.cs,ShowFPS,public float UpdateInterval,Match
+Sdk/Xslam/Scripts/ShowFPS.cs,ShowFPS,public static int tris,Match
+Sdk/Xslam/Scripts/ShowFPS.cs,ShowFPS,public static int verts,Match
+Sdk/Xslam/Scripts/Sound.cs,,public class Sound : MonoBehaviour,Match
+Sdk/Xslam/Scripts/Sound.cs,Sound,public void PlayExist (),Match
+Sdk/Xslam/Scripts/Sound.cs,Sound,public void PlayRecord (),Match
+Sdk/Xslam/Scripts/Sound.cs,Sound,public void Record (),Match
+Sdk/Xslam/Scripts/StreamToggle.cs,,public class StreamToggle : MonoBehaviour,Match
+Sdk/Xslam/Scripts/StreamToggle.cs,StreamToggle,public Toggle toggleGesture,Match
+Sdk/Xslam/Scripts/StreamToggle.cs,StreamToggle,public Toggle toggleRgb,Match
+Sdk/Xslam/Scripts/StreamToggle.cs,StreamToggle,public Toggle toggleStereo,Match
+Sdk/Xslam/Scripts/StreamToggle.cs,StreamToggle,public Toggle toggleTof,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,,public class XSlamCameraController : MonoBehaviour,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public CnnSources cnnSource,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public SlamModes slamMode,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public Vector3 positionOrigin,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public enum CnnSources,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public enum SlamModes,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public float boost,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public string cnnDescriptor,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public string cnnModel,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public void ResetSlam (),Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController,public void setSlamMode (SlamModes mode),Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController.CnnSources,Left = 0,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController.CnnSources,RGB,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController.CnnSources,Right,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController.CnnSources,TOF,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController.SlamModes,Device = 0,Match
+Sdk/Xslam/Scripts/XSlamCameraController.cs,XSlamCameraController.SlamModes,Host,Match
+Sdk/Xslam/Scripts/XvFisheyeCalibration.cs,XvXR.Foundation,public static class XvFisheyeCalibration,Match
+Sdk/Xslam/Scripts/XvFisheyeCalibration.cs,XvXR.Foundation.XvFisheyeCalibration,"public static bool TryReadSeucm (out SeucmCamera[] cameras, out int cameraCount, out string error)",Match
+Sdk/Xslam/Scripts/XvFisheyeCalibration.cs,XvXR.Foundation.XvFisheyeCalibration,public struct SeucmCamera,Match
+Sdk/Xslam/Scripts/XvFisheyeCalibration.cs,XvXR.Foundation.XvFisheyeCalibration.SeucmCamera,public double[] intrinsic,Match
+Sdk/Xslam/Scripts/XvFisheyeCalibration.cs,XvXR.Foundation.XvFisheyeCalibration.SeucmCamera,public double[] rotation,Match
+Sdk/Xslam/Scripts/XvFisheyeCalibration.cs,XvXR.Foundation.XvFisheyeCalibration.SeucmCamera,public double[] translation,Match
+Sdk/Xslam/Scripts/XvFisheyeCalibration.cs,XvXR.Foundation.XvFisheyeCalibration.SeucmCamera,"public int cameraIndex,modelIndex,width,height",Match
+Sdk/Xslam/Scripts/XvGesture.cs,,public class XvGesture : MonoBehaviour,Match
+Sdk/Xslam/Scripts/XvGesture.cs,,public struct EventInfo,Match
+Sdk/Xslam/Scripts/XvGesture.cs,,public struct GestureInfo,Match
+Sdk/Xslam/Scripts/XvGesture.cs,EventInfo,public float x,Match
+Sdk/Xslam/Scripts/XvGesture.cs,EventInfo,public float y,Match
+Sdk/Xslam/Scripts/XvGesture.cs,EventInfo,public int dis_diff_,Match
+Sdk/Xslam/Scripts/XvGesture.cs,EventInfo,public int id,Match
+Sdk/Xslam/Scripts/XvGesture.cs,GestureInfo,public float x,Match
+Sdk/Xslam/Scripts/XvGesture.cs,GestureInfo,public float y,Match
+Sdk/Xslam/Scripts/XvGesture.cs,GestureInfo,public int dis_diff_,Match
+Sdk/Xslam/Scripts/XvGesture.cs,GestureInfo,public int id,Match
+Sdk/Xslam/Scripts/XvGesture.cs,XvGesture,public static EventInfo[] GetEvents (),Match
+Sdk/Xslam/Scripts/XvGesture.cs,XvGesture,public static GestureInfo GetGesture (),Match
+Sdk/Xslam/Scripts/XvGesture.cs,XvGesture,public static bool Ready (),Match
+Sdk/Xslam/Scripts/XvGesture.cs,XvGesture,public static void InitGes (int fd),Match
+Sdk/Xslam/Scripts/XvGesture.cs,XvGesture,public static void ShowAndroidToast (string message),Match
+Sdk/Xslam/Scripts/XvGesture.cs,XvGesture,public static void StartGes (),Match
+Sdk/Xslam/Scripts/XvGesture.cs,XvGesture,public static void StopGes (),Match
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2,public sealed class G2FisheyeChannel : IDisposable,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public G2FisheyeChannel (int index),Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public ReaderState State get privateset,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public Texture Texture get privateset,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public bool IsOpen,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public bool Poll (),Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public bool Start (),Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public double Timestamp get privateset,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public enum ReaderState,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public int Index get,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public void Dispose (),Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel,public void Stop (),Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel.ReaderState,Faulted,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel.ReaderState,Interrupted,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel.ReaderState,Live,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel.ReaderState,Starting,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel.ReaderState,Stopped,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel.ReaderState,TimedOut,Package-specific declaration
+SingrayG2/Runtime/G2FisheyeChannel.cs,Singray.G2.G2FisheyeChannel.ReaderState,Unavailable,Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2,public sealed class G2PreviewCapture : IDisposable,Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public bool Recording,Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public bool Rotate180 get set,Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public int Frames,Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public string End (),Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public string LastFile get privateset,Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public string Photo (Texture source),Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public void Begin (Texture source),Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public void Dispose (),Package-specific declaration
+SingrayG2/Runtime/G2PreviewCapture.cs,Singray.G2.G2PreviewCapture,public void Push (Texture source),Package-specific declaration
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2,public sealed class SingrayG2Manager : MonoBehaviour,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public SingrayG2RuntimeMode ActiveRuntimeMode,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public SingrayG2RuntimeMode ConfiguredRuntimeMode,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public bool DiagnosticsEnabled,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public bool IsSdkReady,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public bool IsSensorRunning (SingrayG2SensorStream stream),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public bool IsSimulation,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public bool TryGetImuSample (out SingrayG2ImuSample sample),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,"public bool TryGetRgbPixelWorldPosition (Vector2 pixel, out Vector3 worldPosition)",Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public bool TryGetTofPointCloud (out Vector3[] points),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,"public const string ProductCode = ""SINGRAY_G2""",Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,"public const string ProductName = ""Singray G2""",Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public event Action<SingrayG2DeviceEvent> DeviceEventArrived,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,"public event Action<SingrayG2SensorStream, SingrayG2CameraFrame> CameraFrameArrived",Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,"public event Action<int, double> AmbientLightChanged",Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public int StartImu (),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public int StopImu (),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public static SingrayG2Manager Instance get,Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void ConfigureRgb (SingrayG2RgbSettings settings),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void ConfigureTof (SingrayG2TofSettings settings),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void SetDiagnosticsEnabled (bool enabled),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void SetDisplayBrightness (int level),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void SetRuntimeMode (SingrayG2RuntimeMode mode),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StartDeviceEvents (),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StartRgbd (),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StartSensor (SingrayG2SensorStream stream),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StartTofPointCloud (),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StopDeviceEvents (),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StopRgbd (),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StopSensor (SingrayG2SensorStream stream),Match
+SingrayG2/Runtime/SingrayG2Manager.cs,Singray.G2.SingrayG2Manager,public void StopTofPointCloud (),Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public enum SingrayG2RgbResolution,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public enum SingrayG2RuntimeMode,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public enum SingrayG2SensorStream,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public enum SingrayG2TofFrameRate,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public enum SingrayG2TofResolution,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public readonly struct SingrayG2CameraFrame,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public readonly struct SingrayG2DeviceEvent,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public readonly struct SingrayG2ImuSample,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public sealed class SingrayG2RgbSettings,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2,public sealed class SingrayG2TofSettings,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public Quaternion ExtrinsicRotation get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public Quaternion Rotation get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,"public SingrayG2CameraFrame (int width, int height, Texture texture, double timestamp, Vector3 position, Quaternion rotation, Vector3 extrinsicPosition, Quaternion extrinsicRotation, Vector4 intrinsics, Vector4 distortion, float distortionK3)",Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public Texture Texture get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public Vector3 ExtrinsicPosition get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public Vector3 Position get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public Vector4 Distortion get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public Vector4 Intrinsics get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public bool HasIntrinsics get,Added in MRTK 3 preview.32
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public double Timestamp get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public float DistortionK3 get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public int Height get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2CameraFrame,public int Width get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2DeviceEvent,"public SingrayG2DeviceEvent (double hostTimestamp, long deviceTimestampMicroseconds, int type, int state)",Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2DeviceEvent,public bool IsAmbientLight,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2DeviceEvent,public double HostTimestamp get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2DeviceEvent,public int State get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2DeviceEvent,public int Type get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2DeviceEvent,public long DeviceTimestampMicroseconds get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2ImuSample,"public SingrayG2ImuSample (double timestamp, Vector3 acceleration, Vector3 angularVelocity, Vector3 magneticField)",Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2ImuSample,public Vector3 Acceleration get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2ImuSample,public Vector3 AngularVelocity get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2ImuSample,public Vector3 MagneticField get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2ImuSample,public double Timestamp get,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbResolution,R1280x720,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbResolution,R1920x1080,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbResolution,R2560x1920,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbResolution,R320x240,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbResolution,R3840x2160,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbResolution,R640x480,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbSettings,public SingrayG2RgbResolution resolution,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RgbSettings,public int framesPerSecond,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RuntimeMode,Auto,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RuntimeMode,NativeDevice,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2RuntimeMode,Simulation,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2SensorStream,ComputeCamera,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2SensorStream,LeftTrackingCamera,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2SensorStream,Rgb,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2SensorStream,RightTrackingCamera,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2SensorStream,TofDepth,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2SensorStream,TofInfrared,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofFrameRate,Fps10 = 10,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofFrameRate,Fps15 = 15,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofFrameRate,Fps20 = 20,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofFrameRate,Fps25 = 25,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofFrameRate,Fps30 = 30,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofFrameRate,Fps5 = 5,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofResolution,Hqvga,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofResolution,Qvga,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofResolution,Vga,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofSettings,public SingrayG2TofFrameRate frameRate,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofSettings,public SingrayG2TofResolution resolution,Match
+SingrayG2/Runtime/SingrayG2Types.cs,Singray.G2.SingrayG2TofSettings,public bool enableInfraredGamma,Match
